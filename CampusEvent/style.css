@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: #f4f1fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  background: white;
+  width: 100%;
+  max-width: 450px;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px #24174715;
+}
+
+.logo {
+  text-align: center;
+  font-size: 40px;
+}
+
+.university {
+  text-align: center;
+  color: #6741a5;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+h1 {
+  text-align: center;
+  color: #241747;
+  font-size: 25px;
+}
+
+h2 {
+  color: #241747;
+  font-size: 17px;
+  text-align: center;
+}
+
+.description {
+  text-align: center;
+  color: #777;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  margin: 16px 0 7px;
+  font-weight: bold;
+  color: #333;
+}
+
+input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+input:focus {
+  outline: 2px solid #8b65c4;
+  border-color: transparent;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 25px;
+  background: #6741a5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4d2e83;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+button.secondary {
+  background: #efe7fb;
+  color: #4d2e83;
+  margin-top: 10px;
+}
+
+button.secondary:hover {
+  background: #e2d5f7;
+}
+
+#message {
+  text-align: center;
+  font-size: 14px;
+}
+
+.share-section {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+  text-align: center;
+}
+
+.qr-box {
+  display: flex;
+  justify-content: center;
+  margin: 15px 0;
+}
+
+.qr-box img,
+.qr-box canvas {
+  border-radius: 8px;
+}
+
+.share-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.share-message {
+  font-size: 13px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.footer {
+  text-align: center;
+  color: #aaa;
+  font-size: 12px;
+  margin-top: 25px;
+}
+
+/* Admin panel */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-size: 13px;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background: #f4f1fa;
+  color: #241747;
+}

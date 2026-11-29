@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusEvent | Etkinlik Katılım Formu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <div class="logo">🎓</div>
+    <p class="university">CAMPUSEVENT</p>
+    <h1>Etkinlik Katılım Formu</h1>
+    <p class="description">
+      Etkinlik katılımınızı kaydetmek için lütfen bilgilerinizi doldurun.
+    </p>
+
+    <form id="attendanceForm">
+      <label for="name">Ad Soyad</label>
+      <input id="name" type="text" required autocomplete="name"
+             placeholder="Adınız ve soyadınız">
+
+      <label for="phone">Telefon</label>
+      <input id="phone" type="tel" required autocomplete="tel"
+             placeholder="05XX XXX XX XX">
+
+      <label for="email">E-posta</label>
+      <input id="email" type="email" required autocomplete="email"
+             placeholder="ornek@mail.com">
+
+      <button type="submit" id="submitBtn">Katılımımı Kaydet</button>
+    </form>
+
+    <p id="message"></p>
+
+    <!-- Share section: QR code, WhatsApp link, and clipboard copy -->
+    <section class="share-section">
+      <h2>Formu Paylaş</h2>
+      <p class="description">
+        QR kodu okutarak veya bağlantıyı paylaşarak arkadaşlarınızın
+        da katılmasını sağlayabilirsiniz.
+      </p>
+      <div id="qrcode" class="qr-box"></div>
+      <div class="share-actions">
+        <button type="button" id="whatsappBtn" class="secondary">
+          WhatsApp ile Paylaş
+        </button>
+        <button type="button" id="copyBtn" class="secondary">
+          Bağlantıyı Kopyala
+        </button>
+      </div>
+      <p id="shareMessage" class="share-message"></p>
+    </section>
+
+    <p class="footer">CampusEvent © 2026</p>
+  </main>
+
+  <!-- QRCode.js library (provides the global QRCode constructor) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

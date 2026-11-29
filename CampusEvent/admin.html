@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusEvent | Yönetim Paneli</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Yönetim Paneli</h1>
+
+    <section id="loginSection">
+      <p class="description">Yönetici girişi</p>
+      <label for="adminEmail">E-posta</label>
+      <input id="adminEmail" type="email" autocomplete="username" required>
+
+      <label for="adminPassword">Şifre</label>
+      <input id="adminPassword" type="password" autocomplete="current-password" required>
+
+      <button id="loginBtn" type="button">Giriş Yap</button>
+    </section>
+
+    <section id="dashboard" hidden>
+      <h2>Katılımcılar</h2>
+      <p class="description">Toplam kayıt: <strong id="total">0</strong></p>
+
+      <button id="exportBtn" type="button">CSV İndir</button>
+      <button id="logoutBtn" type="button" class="secondary">Çıkış Yap</button>
+
+      <div style="overflow-x:auto">
+        <table>
+          <thead>
+            <tr>
+              <th>Ad Soyad</th>
+              <th>Telefon</th>
+              <th>E-posta</th>
+              <th>Tarih</th>
+            </tr>
+          </thead>
+          <tbody id="participantList"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <p id="adminMessage"></p>
+  </main>
+
+  <script type="module" src="admin.js"></script>
+</body>
+</html>
